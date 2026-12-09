@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="720" viewBox="0 0 1000 720">
+  <rect width="1000" height="720" fill="#ffffff"/>
+  <text x="40" y="28" font-family="Arial" font-size="16" fill="#555">WIREFRAME - INICIO</text>
+  <rect x="40" y="45" width="920" height="70" fill="none" stroke="#222" stroke-width="2"/>
+  <text x="60" y="87" font-family="Arial" font-size="24" fill="#222">SuperGames</text>
+  <text x="390" y="87" font-family="Arial" font-size="15" fill="#555">Inicio | Cadastro | Login | Produtos | Satisfacao | Quem Somos</text>
+  <rect x="50" y="135" width="900" height="220" fill="none" stroke="#222" stroke-width="2"/>
+  <text x="75" y="175" font-family="Arial" font-size="24" fill="#222">Boas-vindas e chamada para o catalogo</text>
+  <path d="M75 195 H495 M75 220 H460 M75 245 H440" stroke="#777" stroke-width="2"/>
+  <rect x="75" y="275" width="170" height="42" fill="#eeeeee" stroke="#222"/>
+  <text x="105" y="302" font-family="Arial" font-size="15" fill="#333">Ver ofertas</text>
+  <rect x="585" y="165" width="330" height="160" fill="none" stroke="#222" stroke-width="2"/>
+  <path d="M585 165 L915 325 M915 165 L585 325" stroke="#777" stroke-width="2"/>
+  <text x="685" y="250" font-family="Arial" font-size="16" fill="#555">Imagem de destaque</text>
+  <text x="50" y="395" font-family="Arial" font-size="22" fill="#222">Jogos em destaque</text>
+  <g fill="none" stroke="#222" stroke-width="2">
+    <rect x="50" y="415" width="285" height="220"/>
+    <rect x="357" y="415" width="285" height="220"/>
+    <rect x="665" y="415" width="285" height="220"/>
+  </g>
+  <g stroke="#777" stroke-width="2">
+    <path d="M65 430 L320 545 M320 430 L65 545 M372 430 L627 545 M627 430 L372 545 M680 430 L935 545 M935 430 L680 545"/>
+    <path d="M70 565 H270 M70 590 H220 M377 565 H577 M377 590 H527 M685 565 H885 M685 590 H835"/>
+  </g>
+  <g font-family="Arial" font-size="14" fill="#333">
+    <text x="70" y="555">Imagem / produto</text>
+    <text x="377" y="555">Imagem / produto</text>
+    <text x="685" y="555">Imagem / produto</text>
+    <text x="50" y="675">Rodape: direitos reservados e contato</text>
+  </g>
+</svg>
