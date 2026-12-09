@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900">
+  <rect width="1000" height="900" fill="#ffffff"/>
+  <text x="40" y="28" font-family="Arial" font-size="16" fill="#555">WIREFRAME - PRODUTOS</text>
+  <rect x="40" y="45" width="920" height="70" fill="none" stroke="#222" stroke-width="2"/>
+  <text x="60" y="87" font-family="Arial" font-size="24" fill="#222">SuperGames</text>
+  <text x="390" y="87" font-family="Arial" font-size="15" fill="#555">Inicio | Cadastro | Login | Produtos | Satisfacao | Quem Somos</text>
+  <text x="50" y="160" font-family="Arial" font-size="24" fill="#222">Chaves de jogos em oferta</text>
+  <g fill="none" stroke="#222" stroke-width="2">
+    <rect x="50" y="185" width="285" height="295"/>
+    <rect x="357" y="185" width="285" height="295"/>
+    <rect x="665" y="185" width="285" height="295"/>
+    <rect x="50" y="500" width="285" height="295"/>
+    <rect x="357" y="500" width="285" height="295"/>
+    <rect x="665" y="500" width="285" height="295"/>
+  </g>
+  <g stroke="#777" stroke-width="2">
+    <path d="M70 205 L315 335 M315 205 L70 335 M377 205 L622 335 M622 205 L377 335 M685 205 L930 335 M930 205 L685 335"/>
+    <path d="M70 520 L315 650 M315 520 L70 650 M377 520 L622 650 M622 520 L377 650 M685 520 L930 650 M930 520 L685 650"/>
+    <path d="M70 360 H250 M70 390 H290 M70 420 H210 M377 360 H557 M377 390 H597 M377 420 H517 M685 360 H865 M685 390 H905 M685 420 H825"/>
+    <path d="M70 675 H250 M70 705 H290 M70 735 H210 M377 675 H557 M377 705 H597 M377 735 H517 M685 675 H865 M685 705 H905 M685 735 H825"/>
+  </g>
+  <g font-family="Arial" font-size="15" fill="#333">
+    <text x="70" y="350">Imagem do jogo</text>
+    <text x="377" y="350">Imagem do jogo</text>
+    <text x="685" y="350">Imagem do jogo</text>
+    <text x="70" y="455">Nome / preco / comprar</text>
+    <text x="377" y="455">Nome / preco / comprar</text>
+    <text x="685" y="455">Nome / preco / comprar</text>
+    <text x="70" y="665">Imagem do jogo</text>
+    <text x="377" y="665">Imagem do jogo</text>
+    <text x="685" y="665">Imagem do jogo</text>
+    <text x="70" y="770">Nome / preco / comprar</text>
+    <text x="377" y="770">Nome / preco / comprar</text>
+    <text x="685" y="770">Nome / preco / comprar</text>
+    <text x="50" y="850">Sete jogos em oferta e rodape</text>
+  </g>
+</svg>

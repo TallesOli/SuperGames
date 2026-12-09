@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css\estilo.css">
+  <title>Pesquisa de satisfação | SuperGames</title>
+</head>
+
+<body>
+  <header>
+    <a href="index.html"><img src="imgs/logo_supergames.svg" class="site-logo" alt="Logo SuperGames"></a>
+    <br><br>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="cadastro.html">Cadastro</a>
+      <a href="login.html">Login</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="satisfacao.html" aria-current="page">Satisfação</a>
+      <a href="quem_somos.html">Quem Somos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Pesquisa de satisfação</h1>
+      <p>Conte como foi sua experiência com a SuperGames. Os campos marcados são obrigatórios.</p>
+
+      <form action="satisfacao.html" method="post">
+        <div class="form-group">
+          <label for="nome">Nome:</label>
+          <input type="text" name="nome" id="nome" minlength="3" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" name="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="telefone">Telefone (opcional):</label>
+          <input type="tel" name="telefone" id="telefone" pattern="\(?[0-9]{2}\)? ?9?[0-9]{4}-?[0-9]{4}"
+            title="Informe um telefone com DDD, por exemplo: (11) 99999-9999." placeholder="(11) 99999-9999">
+        </div>
+
+        <fieldset class="options">
+          <legend>Como você avalia sua experiência?</legend>
+          <label><input type="radio" name="nota" value="5" required> 5 - Excelente</label>
+          <label><input type="radio" name="nota" value="4"> 4 - Boa</label>
+          <label><input type="radio" name="nota" value="3"> 3 - Regular</label>
+          <label><input type="radio" name="nota" value="2"> 2 - Ruim</label>
+          <label><input type="radio" name="nota" value="1"> 1 - Muito ruim</label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="jogo">Qual jogo você consultou?</label>
+          <select name="jogo" id="jogo" required>
+            <option value="" selected disabled>Selecione um jogo</option>
+            <option value="elden-ring">Elden Ring</option>
+            <option value="death-stranding">Death Stranding</option>
+            <option value="doom-eternal">Doom Eternal</option>
+            <option value="cities-skylines">Cities: Skylines</option>
+            <option value="stardew-valley">Stardew Valley</option>
+            <option value="hollow-knight">Hollow Knight</option>
+            <option value="red-dead-redemption-2">Red Dead Redemption 2</option>
+            <option value="outro">Outro</option>
+          </select>
+        </div>
+
+        <fieldset class="options">
+          <legend>O que podemos melhorar?</legend>
+          <label><input type="checkbox" name="melhorias" value="catalogo"> Variedade do catálogo</label>
+          <label><input type="checkbox" name="melhorias" value="precos"> Preços e ofertas</label>
+          <label><input type="checkbox" name="melhorias" value="navegacao"> Navegação do site</label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="comentario">Comentários:</label>
+          <textarea name="comentario" id="comentario" rows="5" minlength="10" required></textarea>
+        </div>
+
+        <button type="submit">Enviar avaliação</button>
+      </form>
+
+      <p>Precisa falar conosco? Envie um email para
+        <a href="mailto:contato@supergames.com">contato@supergames.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SuperGames. Todos os direitos reservados.</p>
+    <p>Contato: <a href="mailto:contato@supergames.com">contato@supergames.com</a></p>
+  </footer>
+</body>
+
+</html>
